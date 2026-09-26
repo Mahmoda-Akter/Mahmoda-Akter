@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 <h1 align="center">Hi 👋, I'm Mahmoda Akter</h1>
 <h3 align="center">Learning **React.js & Full Stack Development** Building **web apps** and exploring new tech</h3>
 
-- 🔭 I’m currently working on [digitoolsweb](https://digitoolsweb.netlify.app/)
+- 🔭 I’m currently working on [krishibazer](https://krishibazer.vercel.app/)
 
-- 🌱 I’m currently learning **React js**
+- 🌱 I’m currently learning **TypeScript**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Mahmoda-Akter](https://github.com/Mahmoda-Akter)
 
